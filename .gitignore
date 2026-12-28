@@ -1,0 +1,6 @@
+*.o
+game.*
+cd/0.bin
+build/
+__pycache__/
+debug.txt
